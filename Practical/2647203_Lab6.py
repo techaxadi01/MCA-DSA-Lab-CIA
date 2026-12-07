@@ -24,6 +24,7 @@ class MinHeap:
         if self.heap:
             self.heap[0] = last_item
             self._shift_down(0)
+            
         return min_item
 
     def is_empty(self):
